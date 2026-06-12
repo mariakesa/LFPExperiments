@@ -86,6 +86,7 @@ import matplotlib.pyplot as plt
 from allensdk.brain_observatory.ecephys.ecephys_project_cache import (
     EcephysProjectCache,
 )
+import time
 
 
 # =============================================================================
@@ -1919,4 +1920,10 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+    start_time = time.time()
     main()
+    end_time = time.time()
+    elapsed = end_time - start_time
+    print("\n" + "=" * 80)
+    print(f"Total elapsed time: {elapsed:.2f} seconds ({elapsed/60:.2f} minutes)")
+    print("=" * 80)

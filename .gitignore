@@ -209,3 +209,13 @@ __marimo__/
 /data
 
 /experiments/005--AnimateInanimateRRR/rrr_lfp_outputs
+.eeg_venv
+
+/eeg-data/002--DecodingAnalysis/sub07_animacy_decoding_outputs
+
+/eeg-data/002--DecodingAnalysis/sub07_erp_animacy_outputs
+
+/eeg-data/003--ConvNet/sub07_recurrence_animacy_outputs
+
+/eeg-data/003--ConvNet/sub07_windowed_waveform_vs_recurrence_outputs
+/eeg-data/002--DecodingAnalysis/sub07_ica009_animacy_outputs

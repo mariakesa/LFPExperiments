@@ -219,3 +219,5 @@ __marimo__/
 
 /eeg-data/003--ConvNet/sub07_windowed_waveform_vs_recurrence_outputs
 /eeg-data/002--DecodingAnalysis/sub07_ica009_animacy_outputs
+
+/results
